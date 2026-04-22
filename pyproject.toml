@@ -1,0 +1,18 @@
+[project]
+name = "own-agent"
+version = "0.1.0"
+description = ""
+authors = [
+    {name = "Rajesh Kumar",email = "developerajesh95@gmail.com"}
+]
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "anthropic (>=0.96.0,<0.97.0)",
+    "edge-tts (>=7.2.8,<8.0.0)"
+]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
